@@ -1,0 +1,54 @@
+# Gradle
+BE/.gradle/
+BE/build/
+!BE/gradle/wrapper/gradle-wrapper.jar
+!BE/gradle/wrapper/gradle-wrapper.properties
+
+# Java
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+.history/
+
+# Node / FE
+node_modules/
+
+# Env
+.env
+**/.env
+.env.test
+**/.env.test
+
+# Jenkins
+jenkins_home/
+
+# Logs
+*.log
+
+#yml
+**/application.yml
+**/application-test.yml
+
+#expo
+.expo/
+
+#python
+AI/__pycache__/
+AI/*.py[cod]
+
+#firebase
+**/BE/src/main/resources/firebase/serviceAccountKey.json
